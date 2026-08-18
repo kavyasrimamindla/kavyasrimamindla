@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Kavyasri 👋
 
-<!--
-**kavyasrimamindla/kavyasrimamindla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science and Engineering Graduate
 
-Here are some ideas to get you started:
+💻 Python Full Stack & AI Learner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- DSA
+
+### Projects
+- Misinformation Early Warning Dashboard
+- Movie Ticket Booking System
+- ATM Management System
+
+### Currently Learning
+- Python Full Stack Development
+- AI Integration
+- Data Structures & Algorithms
+
+### Connect with me
+- [LinkedIn](https://www.linkedin.com/in/kavyasri-mamindla/)
+- [GitHub](https://github.com/kavyasrimamindla)
